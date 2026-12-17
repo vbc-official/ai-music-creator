@@ -1,6 +1,6 @@
 {
   "name": "ai-music-creator",
-  "displayName": "AI Music Creator (AI-46) — Sáng tác nhạc theo chủ đề và thể loại",
+  "displayName": "AI Music Creator - Sáng tác nhạc theo chủ đề và thể loại",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -12,7 +12,7 @@
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng muốn viết lời bài hát tiếng Việt (hoặc song ngữ) theo chủ đề tình yêu, gia đình, sinh nhật, động lực, trend TikTok/Reels",
-    "Người dùng cần làm Jingle quảng cáo 15–30 giây bắt tai cho thương hiệu/sản phẩm",
+    "Người dùng cần làm Jingle quảng cáo 15-30 giây bắt tai cho thương hiệu/sản phẩm",
     "Người dùng cần tạo nhạc nền (BGM / Instrumental) cho video YouTube, podcast, vlog, livestream"
   ]
 }

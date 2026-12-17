@@ -1,4 +1,4 @@
-# Mẫu Sáng Tác Nhạc & Ví Dụ Thực Tế — AI Music Creator
+# Mẫu Sáng Tác Nhạc & Ví Dụ Thực Tế - AI Music Creator
 
 Tài liệu gồm 2 blueprint (Bài hát V-Pop/Acoustic hoàn chỉnh & Jingle Quảng cáo 20s) và 1 ví dụ thực tế bằng tiếng Việt.
 
@@ -7,15 +7,15 @@ Tài liệu gồm 2 blueprint (Bài hát V-Pop/Acoustic hoàn chỉnh & Jingle Q
 ## Mẫu 1: Blueprint Bài Hát Đầy Đủ (Suno / Udio)
 
 ```markdown
-### [STYLE PROMPT — COPY VÀO Ô STYLE]
-[Genre], [BPM] BPM, [Mood], [Vocal type — e.g. Clear warm female Vietnamese vocal], [Instrumentation — e.g. acoustic guitar, soft piano, light drums]
+### [STYLE PROMPT - COPY VÀO Ô STYLE]
+[Genre], [BPM] BPM, [Mood], [Vocal type - e.g. Clear warm female Vietnamese vocal], [Instrumentation - e.g. acoustic guitar, soft piano, light drums]
 
-### [LYRICS — COPY VÀO Ô LYRICS]
+### [LYRICS - COPY VÀO Ô LYRICS]
 [Intro]
 (Soft acoustic guitar melody, warm atmosphere)
 
 [Verse 1]
-(7-8 âm tiết/dòng — kể bối cảnh nhẹ nhàng, dùng nhiều thanh bằng)
+(7-8 âm tiết/dòng - kể bối cảnh nhẹ nhàng, dùng nhiều thanh bằng)
 [Câu 1...]
 [Câu 2...]
 [Câu 3...]
@@ -46,7 +46,7 @@ Tài liệu gồm 2 blueprint (Bài hát V-Pop/Acoustic hoàn chỉnh & Jingle Q
 
 ---
 
-## Mẫu 2: Blueprint Jingle Quảng Cáo 15–30 Giây & BGM
+## Mẫu 2: Blueprint Jingle Quảng Cáo 15-30 Giây & BGM
 
 ```markdown
 ### [STYLE PROMPT JINGLE]
@@ -55,7 +55,7 @@ Upbeat Indie Pop, 120 BPM, cheerful, catchy, bright ukulele, hand claps, warm ba
 ### [LYRICS JINGLE 20s]
 [Intro] (2s - tiếng chuông leng keng / vỗ tay)
 [Hook]
-[Tên thương hiệu] — [Lợi ích 4-5 chữ]!
+[Tên thương hiệu] - [Lợi ích 4-5 chữ]!
 [Câu vần 6-7 chữ nhắc lại tên thương hiệu]!
 [Tagline chốt]
 [Outro] (Nhạc dứt gọn)
@@ -77,7 +77,7 @@ Upbeat Indie Pop, 120 BPM, cheerful, catchy, bright ukulele, hand claps, warm ba
 Sáng thức giấc ghé Nắng Sớm thôi nào
 Ly cà phê thơm đánh thức ngày mới
 Một ngụm say mê vị ngon khó quên
-Nắng Sớm Coffee — Năng lượng mỗi ngày!
+Nắng Sớm Coffee - Năng lượng mỗi ngày!
 
 [Outro]
 (Crisp guitar chord, upbeat chime)
