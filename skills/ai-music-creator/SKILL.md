@@ -13,6 +13,8 @@ metadata:
 
 # AI Music Creator - Sáng Tác Nhạc & Jingle Chuẩn Thanh Điệu
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill này giúp nhà sáng tạo nội dung, marketer và người dùng phổ thông sáng tác bài hát, jingle thương hiệu hoặc nhạc nền (BGM) chất lượng cao trên các nền tảng AI (Suno, Udio), đặc biệt xử lý tốt **thanh điệu tiếng Việt** để hát tự nhiên, không bị ngang hay lạc dấu.
 
 ## Khi nào kích hoạt (When to Use)
