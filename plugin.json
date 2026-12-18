@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-music-creator",
-  "homepage": "https://github.com/vbc-official/ai-music-creator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Compose songs and lyrics by theme and genre. Sáng tác nhạc theo chủ đề và thể loại. Target: Content Creators / Nhà sáng tạo nội dung.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

@@ -1,14 +1,7 @@
 ---
 name: ai-music-creator
-description: Sáng tác lời bài hát, jingle quảng cáo và nhạc nền (BGM) theo chủ đề, thể loại cho Suno/Udio; tối ưu cấu trúc bài hát, thẻ BPM/nhạc cụ, xử lý thanh điệu tiếng Việt không bị lạc dấu và kèm checklist bản quyền.
-metadata:
-  code: "AI-46"
-  title: "AI Music Creator"
-  group: "Dễ lan truyền"
-  priority: null
-  target_users: "Nhà sáng tạo nội dung"
-  menu_categories: ["Trending", "Video & Audio"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Music Creator: Sáng tác lời bài hát, jingle quảng cáo và nhạc nền (BGM) theo chủ đề, thể loại cho Suno/Udio; tối ưu cấu trúc bài hát, thẻ BPM/nhạc cụ, xử lý thanh điệu tiếng Việt không bị lạc dấu và kèm checklist bản quyền.
 ---
 
 # AI Music Creator - Sáng Tác Nhạc & Jingle Chuẩn Thanh Điệu
