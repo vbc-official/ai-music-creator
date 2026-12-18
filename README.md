@@ -52,6 +52,14 @@ Copy `skills/ai-music-creator/` into `~/.gemini/config/skills/`, `~/.claude/skil
 - *"Người dùng cần làm Jingle quảng cáo 15-30 giây bắt tai cho thương hiệu/sản phẩm"*
 - *"Người dùng cần tạo nhạc nền (BGM / Instrumental) cho video YouTube, podcast, vlog, livestream"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Compose songs and lyrics by theme and genre
+- **Target Audience:** Content Creators
+- **Operating Manual:** See [skills/ai-music-creator/SKILL.md](./skills/ai-music-creator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-music-creator to compose songs and lyrics by theme and genre."*
+
 ---
 
 ## License / Giấy phép

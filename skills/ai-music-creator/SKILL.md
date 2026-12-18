@@ -1,7 +1,7 @@
 ---
 name: ai-music-creator
 description: >-
-  Use when applying AI Music Creator: Sáng tác lời bài hát, jingle quảng cáo và nhạc nền (BGM) theo chủ đề, thể loại cho Suno/Udio; tối ưu cấu trúc bài hát, thẻ BPM/nhạc cụ, xử lý thanh điệu tiếng Việt không bị lạc dấu và kèm checklist bản quyền.
+  Use when you need to compose songs and lyrics by theme and genre | Kích hoạt khi cần sáng tác nhạc theo chủ đề và thể loại.
 ---
 
 # AI Music Creator - Sáng Tác Nhạc & Jingle Chuẩn Thanh Điệu

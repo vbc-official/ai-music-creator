@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-music-creator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Compose songs and lyrics by theme and genre. Sáng tác nhạc theo chủ đề và thể loại. Target: Content Creators / Nhà sáng tạo nội dung.",
+  "description": "Compose songs and lyrics by theme and genre | Sáng tác nhạc theo chủ đề và thể loại",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng muốn viết lời bài hát tiếng Việt (hoặc song ngữ) theo chủ đề tình yêu, gia đình, sinh nhật, động lực, trend TikTok/Reels",
